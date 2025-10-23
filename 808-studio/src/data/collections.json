@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "New Arrivals",
+    "description": "Discover our latest collection of contemporary fashion pieces",
+    "image": "/api/placeholder/600/400",
+    "featured": true
+  },
+  {
+    "id": "2",
+    "name": "Summer Collection",
+    "description": "Light and breezy pieces perfect for the warm season",
+    "image": "/api/placeholder/600/400",
+    "featured": true
+  },
+  {
+    "id": "3",
+    "name": "Winter Essentials",
+    "description": "Cozy and warm pieces to keep you comfortable during cold months",
+    "image": "/api/placeholder/600/400",
+    "featured": false
+  },
+  {
+    "id": "4",
+    "name": "Accessories",
+    "description": "Complete your look with our curated selection of accessories",
+    "image": "/api/placeholder/600/400",
+    "featured": false
+  }
+]
